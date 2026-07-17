@@ -1,5 +1,11 @@
 # effect
 
+## 3.22.1
+
+### Patch Changes
+
+- [#6443](https://github.com/Effect-TS/effect/pull/6443) [`7ccbd9c`](https://github.com/Effect-TS/effect/commit/7ccbd9cfc78c5e0d71c75c06fb69c80ba5a0b0ac) Thanks @coyaSONG! - Clarify that `Context.GenericTag` requires a key.
+
 ## 3.22.0
 
 ### Minor Changes
